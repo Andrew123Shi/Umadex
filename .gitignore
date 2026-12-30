@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.venv/
+.tmp/
+__pycache__/
+*.lnk
+*.log
+.DS_Store
+/AGENTS.md
+
+# Raw game files and download caches from the sync. The leading slash keeps public/data/ tracked.
+/data/
